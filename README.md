@@ -198,3 +198,6 @@ The frontend faithfully replicates the **GH Delights** design from the provided 
 | type | ❌ | product / service |
 | category | ✅ | Pastries |
 "# GH-delightsFinal" 
+"# GH-delightsFinal" 
+"# gh-delights" 
+"# gh-delights" 
